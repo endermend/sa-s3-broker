@@ -22,6 +22,9 @@ def _build_redis_settings(config: Config) -> RedisSettings:
         host=config.REDIS.HOST,
         port=config.REDIS.PORT,
         password=config.REDIS.PASSWORD,
+        conn_timeout=10,
+        conn_retries=5,
+        conn_retry_delay=1,
     )
 
 
