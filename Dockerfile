@@ -28,6 +28,7 @@ WORKDIR /app
 
 COPY --from=builder --chown=nonroot:nonroot /app/.venv /app/.venv
 COPY --from=builder --chown=nonroot:nonroot /app/src /app/src
+COPY --chown=nonroot:nonroot .env config.yaml /app/
 
 COPY --chown=nonroot:nonroot start.sh /app/start.sh
 RUN chmod +x /app/start.sh
