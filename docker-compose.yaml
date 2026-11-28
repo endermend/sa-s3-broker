@@ -4,6 +4,8 @@ services:
     build: .
     ports:
       - "8000:${APP__PORT}"
+    env_file:
+      - .env
     cpus: "1.0"
     pids_limit: 100
     oom_score_adj: 500
