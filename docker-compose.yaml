@@ -23,8 +23,6 @@ services:
       POSTGRES_DB: ${DB__NAME}
       POSTGRES_USER: ${DB__USER}
       POSTGRES_PASSWORD: ${DB__PASSWORD}
-    ports:
-      - "5433:5432"
     volumes:
       - ./init-db:/docker-entrypoint-initdb.d:ro
       - database_data:/var/lib/postgresql
@@ -40,8 +38,6 @@ services:
   redis:
     image: redis:7-alpine
     container_name: redis
-    ports:
-      - "127.0.0.1:6379:6379"
     volumes:
       - redis_data:/data
     command: >
