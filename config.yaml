@@ -1,6 +1,6 @@
-s3:
-  lifespan: 300
-  endpoint: https://s3.cloud.ru
-  global_endpoint: https://global.s3.cloud.ru
-app:
-  env: dev
+S3:
+  LIFESPAN: 300
+  ENDPOINT: https://s3.cloud.ru
+  GLOBAL_ENDPOINT: https://global.s3.cloud.ru
+APP:
+  ENV: dev
