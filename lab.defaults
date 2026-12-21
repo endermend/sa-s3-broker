@@ -1,0 +1,13 @@
+APP__PORT=8000
+DB__HOST=database
+DB__PORT=5432
+DB__NAME=lab
+DB__USER=lab
+DB__PASSWORD=local-lab-only
+REDIS__HOST=redis
+REDIS__PORT=6379
+REDIS__PASSWORD=local-lab-only
+S3__TENANT_ID=unused
+S3__ACCESS_KEY=unused
+S3__SECRET_KEY=unused
+S3__BUCKET_NAME=unused
