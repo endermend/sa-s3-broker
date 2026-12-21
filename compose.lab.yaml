@@ -1,0 +1,10 @@
+services:
+  backend:
+    env_file: !override
+      - lab.defaults
+    ports: !override
+      - "127.0.0.1:8000:8000"
+    environment:
+      LAB_CHAOS: "1"
+    mem_limit: ${LAB_MEMORY_LIMIT:?Run scripts/calibrate.sh first}
+    memswap_limit: ${LAB_MEMORY_LIMIT}
